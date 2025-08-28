@@ -20,7 +20,7 @@ defmodule Asn1Compiler.MixProject do
 
   def application() do
     [
-      extra_applications: []
+      extra_applications: [:asn1]
     ]
   end
 
